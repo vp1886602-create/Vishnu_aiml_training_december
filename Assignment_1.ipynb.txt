@@ -1,0 +1,173 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "ht20MQYJYlLy"
+      },
+      "outputs": [],
+      "source": [
+        "# Username Validation System\n",
+        "\n",
+        "username = input(\"Enter your username: \")\n",
+        "\n",
+        "if len(username) < 5:\n",
+        "    print(\"Invalid username: Must contain at least 5 characters.\")\n",
+        "\n",
+        "    elif username.isspace():\n",
+        "        print(\"Invalid username: Username cannot contain only spaces.\")\n",
+        "\n",
+        "        elif username.lower() == \"admin\":\n",
+        "            print(\"Invalid username: 'admin' is not allowed.\")\n",
+        "\n",
+        "            else:\n",
+        "                print(\"Valid username!\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Student Marks Analysis\n",
+        "\n",
+        "# Creating a list of student marks\n",
+        "marks = [78, 35, 92, 40, 61]\n",
+        "\n",
+        "# Converting list into tuple\n",
+        "marks_tuple = tuple(marks)\n",
+        "\n",
+        "# Displaying collections and their data types\n",
+        "print(\"Marks List:\", marks)\n",
+        "print(\"Data type of list:\", type(marks))\n",
+        "\n",
+        "print(\"Marks Tuple:\", marks_tuple)\n",
+        "print(\"Data type of tuple:\", type(marks_tuple))\n",
+        "\n",
+        "# Finding highest and lowest marks\n",
+        "print(\"Highest marks:\", max(marks))\n",
+        "print(\"Lowest marks:\", min(marks))\n",
+        "\n",
+        "# Counting students who scored at least 40\n",
+        "count = marks.count(40) + (marks[0] >= 40) + (marks[1] >= 40) + (marks[2] >= 40) + (marks[4] >= 40)\n",
+        "\n",
+        "print(\"Students scoring at least 40:\", count)\n",
+        "\n",
+        "# Checking whether all marks are within 0 to 100\n",
+        "valid_marks = (\n",
+        "    marks[0] >= 0 and marks[0] <= 100 and\n",
+        "        marks[1] >= 0 and marks[1] <= 100 and\n",
+        "            marks[2] >= 0 and marks[2] <= 100 and\n",
+        "                marks[3] >= 0 and marks[3] <= 100 and\n",
+        "                    marks[4] >= 0 and marks[4] <= 100\n",
+        "                    )\n",
+        "\n",
+        "                    print(\"Are all marks valid?\", valid_marks)\n",
+        "\n",
+        "                    # Changing an element in the list\n",
+        "                    marks[0] = 85\n",
+        "                    print(\"Modified list:\", marks)\n",
+        "\n",
+        "                    # Changing an element in the tuple\n",
+        "                    # This produces an error because tuples are immutable.\n",
+        "                    # marks_tuple[0] = 85\n",
+        "\n",
+        "                    # Observation:\n",
+        "                    # Lists are mutable, so their elements can be changed.\n",
+        "                    # Tuples are immutable, so their elements cannot be changed."
+      ],
+      "metadata": {
+        "id": "B785lZ0UYutl"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "count = (marks[0] >= 40) + (marks[1] >= 40) + (marks[2] >= 40) + (marks[3] >= 40) + (marks[4] >= 40)"
+      ],
+      "metadata": {
+        "id": "jfU2dDUAYzpv"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Online Shopping Discount Eligibility\n",
+        "\n",
+        "# Accepting input from user\n",
+        "amount = float(input(\"Enter order amount: \"))\n",
+        "\n",
+        "membership = input(\"Are you a member? (yes/no): \")\n",
+        "\n",
+        "# Converting membership input to lowercase\n",
+        "membership = membership.lower()\n",
+        "\n",
+        "# Initial discount\n",
+        "discount_percentage = 0\n",
+        "\n",
+        "# Checking whether the order amount is valid\n",
+        "if amount < 0 or amount > 100000:\n",
+        "\n",
+        "    print(\"Invalid order amount!\")\n",
+        "\n",
+        "    else:\n",
+        "\n",
+        "        # Checking discount eligibility\n",
+        "            if amount >= 5000:\n",
+        "                    discount_percentage = 15\n",
+        "\n",
+        "                        elif amount >= 2000 and amount < 5000 and membership == \"yes\":\n",
+        "                                discount_percentage = 10\n",
+        "\n",
+        "                                    else:\n",
+        "                                            discount_percentage = 0\n",
+        "\n",
+        "                                                # Calculating discount and final amount\n",
+        "                                                    discount_amount = amount * discount_percentage / 100\n",
+        "\n",
+        "                                                        final_amount = amount - discount_amount\n",
+        "\n",
+        "                                                            # Displaying results\n",
+        "                                                                print(\"Original Amount: ₹\", amount)\n",
+        "                                                                    print(\"Discount Percentage:\", discount_percentage, \"%\")\n",
+        "                                                                        print(\"Discount Amount: ₹\", discount_amount)\n",
+        "                                                                            print(\"Final Payable Amount: ₹\", final_amount)\n",
+        "\n",
+        "                                                                                if discount_percentage > 0:\n",
+        "                                                                                        print(\"Eligibility Status: Eligible for discount\")\n",
+        "\n",
+        "                                                                                            else:\n",
+        "                                                                                                    print(\"Eligibility Status: Not eligible for discount\")"
+      ],
+      "metadata": {
+        "id": "NgfXOFbuZJyY"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "IuA_2CbaZM9d"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
